@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-22T05:37:48.062941+00:00",
-  "run_duration_seconds": 158,
+  "generated_at": "2026-11-29T06:08:53.059894+00:00",
+  "run_duration_seconds": 195,
   "categories": [
     "Transformation Titans",
     "Forward Deployers",
@@ -23,7 +23,7 @@
       "kind": "neural search",
       "glyph": "hex",
       "calls": 59,
-      "last_call": "2026-11-22T05:37:48.062941+00:00",
+      "last_call": "2026-11-29T06:08:53.059894+00:00",
       "status": "healthy"
     },
     {
@@ -32,7 +32,7 @@
       "kind": "change-tracking scrape",
       "glyph": "flame",
       "calls": 201,
-      "last_call": "2026-11-22T05:37:48.062941+00:00",
+      "last_call": "2026-11-29T06:08:53.059894+00:00",
       "status": "down"
     },
     {
@@ -41,7 +41,7 @@
       "kind": "synthesis",
       "glyph": "diamond",
       "calls": 6,
-      "last_call": "2026-11-22T05:37:48.062941+00:00",
+      "last_call": "2026-11-29T06:08:53.059894+00:00",
       "status": "down"
     },
     {
@@ -50,7 +50,7 @@
       "kind": "grounded search",
       "glyph": "wave",
       "calls": 3,
-      "last_call": "2026-11-22T05:37:48.062941+00:00",
+      "last_call": "2026-11-29T06:08:53.059894+00:00",
       "status": "healthy"
     }
   ],
@@ -4158,6 +4158,89 @@
   ],
   "insights": [
     {
+      "id": "ins-2026-11-29-1",
+      "scan_date": "2026-11-29",
+      "generated_at": "2026-11-29T06:08:53.057730+00:00",
+      "title": "Agentic Identity and Control Planes Emerge as Core Platform Gravity",
+      "insight": "Enterprise platforms are rapidly integrating or acquiring capabilities for agent identity governance, assurance, and dedicated data infrastructure, establishing robust control planes for autonomous agents. This signifies a critical market shift towards ensuring agents are not only deployed but also securely managed, compliant, and trustworthy within existing enterprise ecosystems.",
+      "trend": "The proliferation of AI agents necessitates sophisticated identity management, security, and data handling mechanisms to maintain enterprise control, compliance, and trust as agent autonomy increases.",
+      "category": "Platform Gravity",
+      "magnitude": 95,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "Workday Completes Acquisition of C1.ai... Becomes the Identity Governance Layer for People and Agents",
+        "AI Agent Assurance Platform Disseqt Raises $8 Million",
+        "Zipher Raises $53M to Rebuild Data Infrastructure for Agents, by Agents",
+        "Why Software Companies Are Racing to Become the Control Plane for AI Agents - The CODEW",
+        "Bain & Company: Is Your Enterprise Ready to Let AI Agents Act? (trusted context, clear limits, controls)"
+      ],
+      "supersedes": "ins-2026-11-15-4",
+      "superseded_by": null
+    },
+    {
+      "id": "ins-2026-11-29-2",
+      "scan_date": "2026-11-29",
+      "generated_at": "2026-11-29T06:08:53.057730+00:00",
+      "title": "Consulting Firms Transform into AI Deployment Powerhouses",
+      "insight": "Traditional consulting firms are rapidly evolving beyond advisory roles, investing heavily in dedicated AI labs, specialized platforms, and strategic partnerships to become primary deployers and operationalizers of AI agents for enterprises. This marks a shift towards direct, hands-on AI transformation services, often leveraging new tools to enhance their own internal AI capabilities.",
+      "trend": "Enterprises require deep, embedded expertise for complex AI agent deployments, compelling consulting giants and specialized startups to offer comprehensive, platform-driven transformation and deployment services.",
+      "category": "Forward Deployers",
+      "magnitude": 85,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "VirtualBrain raises \u20ac4M to turn consultancies into AI deployers",
+        "PwC's new AI lab signals consulting industry's wider enterprise push",
+        "Verra raises $5M to unlock institutional memory for consulting firms",
+        "ExperienceFlow Launches DATS, Signs $500 Million Partnership MoU with FPT to Transform Fortune 500 Enterprises"
+      ],
+      "supersedes": "ins-2026-11-15-2",
+      "superseded_by": null
+    },
+    {
+      "id": "ins-2026-11-29-3",
+      "scan_date": "2026-11-29",
+      "generated_at": "2026-11-29T06:08:53.057730+00:00",
+      "title": "Enterprise Agent Foundries Attract Record-Breaking Capital",
+      "insight": "Foundational enterprise AI agent providers are securing unprecedented levels of investment, including multi-billion dollar rounds and significant public market valuations, signaling intense confidence in their ability to deliver enterprise-wide AI transformation. This capital influx is fueling the development and scaling of platforms designed for broad agentic deployment, moving beyond niche applications.",
+      "trend": "The market is recognizing the immense potential and proven revenue generation of enterprise-grade AI agent platforms, leading to a concentration of capital in players demonstrating scalability and broad applicability.",
+      "category": "Agent Foundries",
+      "magnitude": 98,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "AI agent provider Sierra closes $1.75B investment amid rapid revenue growth",
+        "Yellow.ai, a Global Leader in Enterprise Agentic AI, to Go Public via $550 Million Merger",
+        "AidenAi Raises $32M Series A from A91 Partners to Build and Deploy AI at Enterprise Scale",
+        "Ema Raises $77M as Enterprise AI Adoption Grows"
+      ],
+      "supersedes": "ins-2026-10-11-1",
+      "superseded_by": null
+    },
+    {
+      "id": "ins-2026-11-29-4",
+      "scan_date": "2026-11-29",
+      "generated_at": "2026-11-29T06:08:53.057730+00:00",
+      "title": "Incumbents Acquire Specialized AI for Digital Labor Automation",
+      "insight": "Established enterprise automation and customer experience platforms are strategically acquiring specialized AI agent companies to embed advanced autonomous capabilities directly into their digital labor offerings. This M&A trend aims to accelerate the delivery of fully autonomous customer service and contact center operations, solidifying market leadership in specific functional areas.",
+      "trend": "Incumbents are leveraging M&A to rapidly integrate best-of-breed AI agent technology, seeking to enhance their existing platforms with deep automation for high-volume, repetitive digital labor tasks and achieve competitive differentiation.",
+      "category": "Digital Labor",
+      "magnitude": 80,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "Automation Anywhere Completes Boost.ai Acquisition, Challenges SaaS Giants in the Race for Autonomous Customer Service Operations",
+        "Five9 completes US$325m acquisition of Level AI"
+      ],
+      "supersedes": "ins-2026-10-11-2",
+      "superseded_by": null
+    },
+    {
       "id": "ins-2026-11-15-1",
       "scan_date": "2026-11-15",
       "generated_at": "2026-11-15T05:21:58.166063+00:00",
@@ -4197,7 +4280,7 @@
         "Genesys Forward-Deployed Engineering Aims to Speed Agentic CX (futurumgroup.com)"
       ],
       "supersedes": "ins-2026-11-08-4",
-      "superseded_by": null
+      "superseded_by": "ins-2026-11-29-2"
     },
     {
       "id": "ins-2026-11-15-3",
@@ -4237,7 +4320,7 @@
         "Scalestack Raises New Funding... Acquires Alysio to Build the Autonomous Infrastructure for Enterprise Agents (www.prnewswire.com)"
       ],
       "supersedes": "ins-2026-11-08-1",
-      "superseded_by": null
+      "superseded_by": "ins-2026-11-29-1"
     },
     {
       "id": "ins-2026-11-08-1",
@@ -4501,7 +4584,7 @@
         "Nous Research raises $90M Series B at $1.5B valuation"
       ],
       "supersedes": "ins-2026-10-04-1",
-      "superseded_by": "ins-2026-10-18-4"
+      "superseded_by": "ins-2026-11-29-3"
     },
     {
       "id": "ins-2026-10-11-2",
@@ -4524,7 +4607,7 @@
         "Harness acquires Augment Code Assets for coding agents"
       ],
       "supersedes": "ins-2026-10-04-2",
-      "superseded_by": "ins-2026-10-18-3"
+      "superseded_by": "ins-2026-11-29-4"
     },
     {
       "id": "ins-2026-10-11-3",
@@ -6782,6 +6865,16 @@
     }
   ],
   "scan_history": [
+    {
+      "date": "2026-11-29",
+      "generated_at": "2026-11-29T06:08:53.059894+00:00",
+      "events_scanned": 601,
+      "red_deltas": 0,
+      "new_insights": 4,
+      "new_competitors": 0,
+      "competitors_scanned": 200,
+      "duration_seconds": 195
+    },
     {
       "date": "2026-11-22",
       "generated_at": "2026-11-22T05:37:48.062941+00:00",
