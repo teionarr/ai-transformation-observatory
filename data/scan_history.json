@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T06:20:17.957833+00:00",
+    "events_scanned": 610,
+    "red_deltas": 0,
+    "new_insights": 3,
+    "new_competitors": 0,
+    "competitors_scanned": 200,
+    "duration_seconds": 145
+  },
+  {
     "date": "2026-11-29",
     "generated_at": "2026-11-29T06:08:53.059894+00:00",
     "events_scanned": 601,

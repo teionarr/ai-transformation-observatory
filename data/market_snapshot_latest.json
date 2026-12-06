@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T06:08:53.059894+00:00",
-  "run_duration_seconds": 195,
+  "generated_at": "2026-12-06T06:20:17.957833+00:00",
+  "run_duration_seconds": 145,
   "categories": [
     "Transformation Titans",
     "Forward Deployers",
@@ -23,7 +23,7 @@
       "kind": "neural search",
       "glyph": "hex",
       "calls": 59,
-      "last_call": "2026-11-29T06:08:53.059894+00:00",
+      "last_call": "2026-12-06T06:20:17.957833+00:00",
       "status": "healthy"
     },
     {
@@ -31,8 +31,8 @@
       "name": "Firecrawl",
       "kind": "change-tracking scrape",
       "glyph": "flame",
-      "calls": 201,
-      "last_call": "2026-11-29T06:08:53.059894+00:00",
+      "calls": 208,
+      "last_call": "2026-12-06T06:20:17.957833+00:00",
       "status": "down"
     },
     {
@@ -40,21 +40,119 @@
       "name": "Gemini 2.5 Flash",
       "kind": "synthesis",
       "glyph": "diamond",
-      "calls": 6,
-      "last_call": "2026-11-29T06:08:53.059894+00:00",
-      "status": "down"
+      "calls": 3,
+      "last_call": "2026-12-06T06:20:17.957833+00:00",
+      "status": "healthy"
     },
     {
       "id": "web",
       "name": "Live Web (Google)",
       "kind": "grounded search",
       "glyph": "wave",
-      "calls": 3,
-      "last_call": "2026-11-29T06:08:53.059894+00:00",
+      "calls": 6,
+      "last_call": "2026-12-06T06:20:17.957833+00:00",
       "status": "healthy"
     }
   ],
   "velocity_feed": [
+    {
+      "id": "v1",
+      "title": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
+      "domain": "www.prnewswire.com",
+      "hours_ago": 118,
+      "velocity": 98,
+      "why": "Massive private equity capital shifting toward aggressive AI-driven corporate transformation and acquisition plays.",
+      "source_url": "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html",
+      "sources": [
+        "exa"
+      ],
+      "category": "Transformation Titans",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v2",
+      "title": "Augment Raises $100M Series B to Scale Supply Chain\u2019s Leading Agentic AI Platform",
+      "domain": "www.businesswire.com",
+      "hours_ago": 110,
+      "velocity": 95,
+      "why": "Deep domain-specific agent platforms attract massive institutional capital to displace traditional enterprise logistics.",
+      "source_url": "https://www.businesswire.com/news/home/20261201834247/en/Augment-Raises-%24100M-Series-B-to-Scale-Supply-Chains-Leading-Agentic-AI-Platform",
+      "sources": [
+        "exa"
+      ],
+      "category": "Vertical Specialists",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v3",
+      "title": "F5 to Acquire AI Agent Security Leader Zenity",
+      "domain": "www.businesswire.com",
+      "hours_ago": 55,
+      "velocity": 92,
+      "why": "Infrastructure incumbents are rapidly acquiring specialized security layers to govern autonomous enterprise agents.",
+      "source_url": "https://www.businesswire.com/news/home/20261203699880/en/F5-to-Acquire-AI-Agent-Security-Leader-Zenity",
+      "sources": [
+        "exa"
+      ],
+      "category": "Platform Gravity",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v4",
+      "title": "Celonis Unveils Enterprise AI Platform for Reinventing Business Operations",
+      "domain": "www.celonis.com",
+      "hours_ago": 102,
+      "velocity": 88,
+      "why": "Process mining giants are evolving into active agentic execution layers for core business operations.",
+      "source_url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
+      "sources": [
+        "exa"
+      ],
+      "category": "Platform Gravity",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v5",
+      "title": "Zeta Global to Acquire Tealium, Strengthening Its Intelligent AI Infrastructure and Advancing Enterprise Data Sovereignty for the Agentic Era",
+      "domain": "www.businesswire.com",
+      "hours_ago": 81,
+      "velocity": 85,
+      "why": "Data sovereignty and unified customer infrastructure are prerequisites for autonomous agent deployment.",
+      "source_url": "https://www.businesswire.com/news/home/20261202473493/en/Zeta-Global-to-Acquire-Tealium-Strengthening-Its-Intelligent-AI-Infrastructure-and-Advancing-Enterprise-Data-Sovereignty-for-the-Agentic-Era",
+      "sources": [
+        "exa"
+      ],
+      "category": "Platform Gravity",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v6",
+      "title": "Prefect Acquires ThruWire to Bring Its Checkpoint Technology to Agentic Workflows",
+      "domain": "www.businesswire.com",
+      "hours_ago": 135,
+      "velocity": 82,
+      "why": "Workflow orchestration tools require native checkpointing to handle stateful, multi-step agent execution safely.",
+      "source_url": "https://www.businesswire.com/news/home/20261130858662/en/Prefect-Acquires-ThruWire-to-Bring-Its-Checkpoint-Technology-to-Agentic-Workflows",
+      "sources": [
+        "exa"
+      ],
+      "category": "Platform Gravity",
+      "scan_date": "2026-12-06"
+    },
+    {
+      "id": "v7",
+      "title": "Coforge Launches an Agent Development Lifecycle (ADLC) Platform Powered by Nuuron That Takes Enterprise AI Agents from Pilot to Production",
+      "domain": "news.coforge.com",
+      "hours_ago": 95,
+      "velocity": 78,
+      "why": "Consultancies are productizing proprietary lifecycle frameworks to scale enterprise agents past the pilot phase.",
+      "source_url": "https://news.coforge.com/newsroom/press-release/coforge-launches-an-agent-development-lifecycle-adlc-platform-powered-by-nuuron-that-takes-enterprise-ai-agents-from-pilot-to-production",
+      "sources": [
+        "exa"
+      ],
+      "category": "Transformation Titans",
+      "scan_date": "2026-12-06"
+    },
     {
       "id": "v1",
       "title": "AuxoAI Raises $20.7M to Scale Forward-Deployed Enterprise AI | Very Frontier",
@@ -4158,6 +4256,61 @@
   ],
   "insights": [
     {
+      "id": "ins-2026-12-06-1",
+      "scan_date": "2026-12-06",
+      "generated_at": "2026-12-06T06:20:17.955873+00:00",
+      "title": "Private Equity Aggressively Acquires Legacy Businesses for AI Transformation",
+      "insight": "General Catalyst and similar institutional investors are deploying massive capital pools\u2014such as Aries Global's $500 million raise\u2014to acquire traditional technology businesses and rebuild them entirely around AI transformation and agentic operations. This represents an evolution from passive enterprise software investing to direct private equity buyouts designed to force-fit agentic digital labor at the holding company level.",
+      "trend": "Private equity firms are capitalizing on the valuation gap between traditional tech operators and AI-native architecture, using acquisition vehicles to bypass slow enterprise sales cycles and instantly deploy autonomous agents across acquired portfolios.",
+      "category": "Transformation Titans",
+      "magnitude": 88,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html"
+      ],
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "ins-2026-12-06-2",
+      "scan_date": "2026-12-06",
+      "generated_at": "2026-12-06T06:20:17.955873+00:00",
+      "title": "Platform Giants Consolidation Targets AI Agent Security and Governance",
+      "insight": "Major infrastructure providers like F5 are aggressively acquiring specialized AI agent security leaders (such as Zenity) to build comprehensive defensive perimeters around enterprise autonomous workflows. This highlights an accelerating market realization that unmanaged agentic actions and multi-model access represent an enterprise vulnerability requiring native platform-level security control planes.",
+      "trend": "The rapid proliferation of production-grade AI agents has expanded the enterprise threat surface, compelling infrastructure incumbents to absorb specialized security startups before deployment bottlenecks stall market adoption.",
+      "category": "Platform Gravity",
+      "magnitude": 85,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "https://investors.f5.com/news/news-details/2026/F5-to-Acquire-AI-Agent-Security-Leader-Zenity/default.aspx"
+      ],
+      "supersedes": "ins-2026-11-29-1",
+      "superseded_by": null
+    },
+    {
+      "id": "ins-2026-12-06-3",
+      "scan_date": "2026-12-06",
+      "generated_at": "2026-12-06T06:20:17.955873+00:00",
+      "title": "Vertical Agent Specialists Command Massive Funding for Industry Scaling",
+      "insight": "Vertical-specific agent platforms across supply chain, life sciences, and security\u2014highlighted by Augment's $100M Series B and Cyrebro AI's $25M round\u2014are securing substantial growth capital to transition from niche tools to dominant operating systems. These platforms demonstrate that buyers prefer specialized, domain-tailored agentic systems over horizontal frameworks that require heavy custom integration.",
+      "trend": "Enterprise buyers are experiencing integration fatigue with generic agent builders, driving capital toward vertical specialists that come pre-trained on industry-specific workflows and compliance guardrails.",
+      "category": "Vertical Specialists",
+      "magnitude": 82,
+      "sources": [
+        "exa"
+      ],
+      "evidence": [
+        "https://www.businesswire.com/news/home/20261201834247/en/Augment-Raises-%24100M-Series-B-to-Scale-Supply-Chains-Leading-Agentic-AI-Platform",
+        "https://www.businesswire.com/news/home/20261203065846/en/CYREBRO-AI-Secures-%2425-Million-to-Become-the-Agentic-SOC-OS-for-MSPs-and-MSSPs"
+      ],
+      "supersedes": "ins-2026-11-08-3",
+      "superseded_by": null
+    },
+    {
       "id": "ins-2026-11-29-1",
       "scan_date": "2026-11-29",
       "generated_at": "2026-11-29T06:08:53.057730+00:00",
@@ -4177,7 +4330,7 @@
         "Bain & Company: Is Your Enterprise Ready to Let AI Agents Act? (trusted context, clear limits, controls)"
       ],
       "supersedes": "ins-2026-11-15-4",
-      "superseded_by": null
+      "superseded_by": "ins-2026-12-06-2"
     },
     {
       "id": "ins-2026-11-29-2",
@@ -4384,7 +4537,7 @@
         "Meta Acquires AI Coding Startup Conductor"
       ],
       "supersedes": "ins-2026-09-27-3",
-      "superseded_by": null
+      "superseded_by": "ins-2026-12-06-3"
     },
     {
       "id": "ins-2026-11-08-4",
@@ -6865,6 +7018,16 @@
     }
   ],
   "scan_history": [
+    {
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T06:20:17.957833+00:00",
+      "events_scanned": 610,
+      "red_deltas": 0,
+      "new_insights": 3,
+      "new_competitors": 0,
+      "competitors_scanned": 200,
+      "duration_seconds": 145
+    },
     {
       "date": "2026-11-29",
       "generated_at": "2026-11-29T06:08:53.059894+00:00",
